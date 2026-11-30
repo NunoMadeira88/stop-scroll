@@ -1,0 +1,211 @@
+{
+  "extName": {
+    "message": "Stop Scroll"
+  },
+  "extDescription": {
+    "message": "Nasconde Shorts, Reel, annunci e suggerimenti sui social. Vedi solo chi segui."
+  },
+  "popupToggleAll": {
+    "message": "Attiva o disattiva Stop Scroll"
+  },
+  "popupSaved": {
+    "message": "✓ Salvato"
+  },
+  "popupAutoSave": {
+    "message": "Le modifiche vengono salvate automaticamente."
+  },
+  "popupOnThisSite": {
+    "message": "Sei su questo sito ora"
+  },
+  "popupOptionsCount": {
+    "message": "$COUNT$ opzioni",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupAllSites": {
+    "message": "Vedi tutti i siti →"
+  },
+  "popupBackToAll": {
+    "message": "← Tutti i siti"
+  },
+  "popupBackToSite": {
+    "message": "← Torna a $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupActiveCount": {
+    "message": "$ACTIVE$ di $TOTAL$ attive",
+    "placeholders": {
+      "active": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "popupSiteOff": {
+    "message": "Disattivato"
+  },
+  "popupUnsupported": {
+    "message": "Questo sito non è interessato da Stop Scroll. Scegli un social network per vederne le opzioni:"
+  },
+  "popupToggleSite": {
+    "message": "Attiva o disattiva $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockedTitle": {
+    "message": "Bloccato — Stop Scroll"
+  },
+  "blockedHeading": {
+    "message": "Smetti di scrollare."
+  },
+  "blockedThisSite": {
+    "message": "Questo sito"
+  },
+  "blockedSuffix": {
+    "message": "è bloccato da Stop Scroll."
+  },
+  "blockedHint": {
+    "message": "Bevi un bicchiere d'acqua, fai una passeggiata o fai quella cosa che stai rimandando."
+  },
+  "blockedBack": {
+    "message": "Indietro"
+  },
+  "opt_youtube_shorts": {
+    "message": "Nascondi gli Shorts"
+  },
+  "opt_youtube_shorts_hint": {
+    "message": "Scaffali, schede e Shorts nei suggerimenti"
+  },
+  "opt_youtube_home": {
+    "message": "Apri su Iscrizioni"
+  },
+  "opt_youtube_home_hint": {
+    "message": "La home mostra solo i canali a cui sei iscritto"
+  },
+  "opt_youtube_related": {
+    "message": "Nascondi i suggerimenti accanto al video"
+  },
+  "opt_youtube_endscreen": {
+    "message": "Nascondi i suggerimenti alla fine del video"
+  },
+  "opt_youtube_autoplay": {
+    "message": "Disattiva la riproduzione automatica"
+  },
+  "opt_youtube_ads": {
+    "message": "Nascondi gli annunci nella pagina"
+  },
+  "opt_youtube_ads_hint": {
+    "message": "Banner e video sponsorizzati negli elenchi"
+  },
+  "opt_youtube_explore": {
+    "message": "Nascondi Esplora e Tendenze"
+  },
+  "opt_youtube_explore_hint": {
+    "message": "Incluso «Altri utenti hanno guardato» nella ricerca"
+  },
+  "opt_instagram_reels": {
+    "message": "Nascondi i Reel"
+  },
+  "opt_instagram_reels_hint": {
+    "message": "Un reel si apre come un post normale, senza scorrere"
+  },
+  "opt_instagram_following": {
+    "message": "Feed «Seguiti»"
+  },
+  "opt_instagram_following_hint": {
+    "message": "Solo gli account che segui, in ordine cronologico"
+  },
+  "opt_instagram_ads": {
+    "message": "Nascondi i post sponsorizzati"
+  },
+  "opt_instagram_suggestions": {
+    "message": "Nascondi i suggerimenti"
+  },
+  "opt_instagram_suggestions_hint": {
+    "message": "«Suggeriti per te» e post di chi non segui"
+  },
+  "opt_instagram_explore": {
+    "message": "Nascondi la griglia di Esplora"
+  },
+  "opt_instagram_explore_hint": {
+    "message": "La ricerca continua a funzionare"
+  },
+  "opt_instagram_threads": {
+    "message": "Nascondi i link a Threads e Meta AI"
+  },
+  "opt_facebook_reels": {
+    "message": "Nascondi i Reel"
+  },
+  "opt_facebook_ads": {
+    "message": "Nascondi i post sponsorizzati"
+  },
+  "opt_facebook_suggestions": {
+    "message": "Nascondi i suggerimenti"
+  },
+  "opt_facebook_suggestions_hint": {
+    "message": "«Suggeriti per te» e post di chi non segui"
+  },
+  "opt_facebook_sidebar": {
+    "message": "Nascondi la colonna di destra"
+  },
+  "opt_facebook_sidebar_hint": {
+    "message": "Sponsorizzati, compleanni e contatti"
+  },
+  "opt_facebook_tabs": {
+    "message": "Nascondi Video, Marketplace e Giochi"
+  },
+  "opt_x_following": {
+    "message": "Apri sempre «Seguiti»"
+  },
+  "opt_x_following_hint": {
+    "message": "Invece di «Per te»"
+  },
+  "opt_x_ads": {
+    "message": "Nascondi gli annunci"
+  },
+  "opt_x_whotofollow": {
+    "message": "Nascondi tendenze e «Chi seguire»"
+  },
+  "opt_x_explore": {
+    "message": "Nascondi Esplora, Grok e Premium"
+  },
+  "opt_linkedin_ads": {
+    "message": "Nascondi i post promossi"
+  },
+  "opt_linkedin_suggestions": {
+    "message": "Nascondi i suggerimenti"
+  },
+  "opt_linkedin_suggestions_hint": {
+    "message": "Post suggeriti e di chi non segui"
+  },
+  "opt_linkedin_news": {
+    "message": "Nascondi notizie e colonna di destra"
+  },
+  "opt_snapchat_spotlight": {
+    "message": "Blocca Spotlight"
+  },
+  "opt_tiktok_block": {
+    "message": "Blocca TikTok"
+  },
+  "opt_tiktok_block_hint": {
+    "message": "L'intero sito è fatto di video brevi"
+  },
+  "opt_kwai_block": {
+    "message": "Blocca Kwai"
+  },
+  "opt_kwai_block_hint": {
+    "message": "L'intero sito è fatto di video brevi"
+  }
+}
