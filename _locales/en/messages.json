@@ -1,0 +1,211 @@
+{
+  "extName": {
+    "message": "Stop Scroll"
+  },
+  "extDescription": {
+    "message": "Hides Shorts, Reels, ads and suggestions on social media. See only who you follow."
+  },
+  "popupToggleAll": {
+    "message": "Turn Stop Scroll on or off"
+  },
+  "popupSaved": {
+    "message": "✓ Saved"
+  },
+  "popupAutoSave": {
+    "message": "Changes are saved automatically."
+  },
+  "popupOnThisSite": {
+    "message": "You're on this site now"
+  },
+  "popupOptionsCount": {
+    "message": "$COUNT$ options",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupAllSites": {
+    "message": "See all sites →"
+  },
+  "popupBackToAll": {
+    "message": "← All sites"
+  },
+  "popupBackToSite": {
+    "message": "← Back to $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupActiveCount": {
+    "message": "$ACTIVE$ of $TOTAL$ on",
+    "placeholders": {
+      "active": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "popupSiteOff": {
+    "message": "Off"
+  },
+  "popupUnsupported": {
+    "message": "This site isn't affected by Stop Scroll. Pick a social network to see its options:"
+  },
+  "popupToggleSite": {
+    "message": "Turn $SITE$ on or off",
+    "placeholders": {
+      "site": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockedTitle": {
+    "message": "Blocked — Stop Scroll"
+  },
+  "blockedHeading": {
+    "message": "Stop scrolling."
+  },
+  "blockedThisSite": {
+    "message": "This site"
+  },
+  "blockedSuffix": {
+    "message": "is blocked by Stop Scroll."
+  },
+  "blockedHint": {
+    "message": "Drink some water, take a walk or do that thing you've been putting off."
+  },
+  "blockedBack": {
+    "message": "Go back"
+  },
+  "opt_youtube_shorts": {
+    "message": "Hide Shorts"
+  },
+  "opt_youtube_shorts_hint": {
+    "message": "Shelves, tabs and Shorts in suggestions"
+  },
+  "opt_youtube_home": {
+    "message": "Open on Subscriptions"
+  },
+  "opt_youtube_home_hint": {
+    "message": "The home page shows only channels you subscribe to"
+  },
+  "opt_youtube_related": {
+    "message": "Hide suggestions next to the video"
+  },
+  "opt_youtube_endscreen": {
+    "message": "Hide suggestions at the end of the video"
+  },
+  "opt_youtube_autoplay": {
+    "message": "Turn off autoplay"
+  },
+  "opt_youtube_ads": {
+    "message": "Hide ads on the page"
+  },
+  "opt_youtube_ads_hint": {
+    "message": "Banners and sponsored videos in lists"
+  },
+  "opt_youtube_explore": {
+    "message": "Hide Explore and Trending"
+  },
+  "opt_youtube_explore_hint": {
+    "message": "Includes \"People also watched\" in search"
+  },
+  "opt_instagram_reels": {
+    "message": "Hide Reels"
+  },
+  "opt_instagram_reels_hint": {
+    "message": "A reel opens as a regular post, no swiping"
+  },
+  "opt_instagram_following": {
+    "message": "\"Following\" feed"
+  },
+  "opt_instagram_following_hint": {
+    "message": "Only accounts you follow, newest first"
+  },
+  "opt_instagram_ads": {
+    "message": "Hide sponsored posts"
+  },
+  "opt_instagram_suggestions": {
+    "message": "Hide suggestions"
+  },
+  "opt_instagram_suggestions_hint": {
+    "message": "\"Suggested for you\" and posts from people you don't follow"
+  },
+  "opt_instagram_explore": {
+    "message": "Hide the Explore grid"
+  },
+  "opt_instagram_explore_hint": {
+    "message": "Search still works"
+  },
+  "opt_instagram_threads": {
+    "message": "Hide Threads and Meta AI links"
+  },
+  "opt_facebook_reels": {
+    "message": "Hide Reels"
+  },
+  "opt_facebook_ads": {
+    "message": "Hide sponsored posts"
+  },
+  "opt_facebook_suggestions": {
+    "message": "Hide suggestions"
+  },
+  "opt_facebook_suggestions_hint": {
+    "message": "\"Suggested for you\" and posts from people you don't follow"
+  },
+  "opt_facebook_sidebar": {
+    "message": "Hide the right column"
+  },
+  "opt_facebook_sidebar_hint": {
+    "message": "Sponsored, birthdays and contacts"
+  },
+  "opt_facebook_tabs": {
+    "message": "Hide Video, Marketplace and Gaming"
+  },
+  "opt_x_following": {
+    "message": "Always open \"Following\""
+  },
+  "opt_x_following_hint": {
+    "message": "Instead of \"For you\""
+  },
+  "opt_x_ads": {
+    "message": "Hide ads"
+  },
+  "opt_x_whotofollow": {
+    "message": "Hide trends and \"Who to follow\""
+  },
+  "opt_x_explore": {
+    "message": "Hide Explore, Grok and Premium"
+  },
+  "opt_linkedin_ads": {
+    "message": "Hide promoted posts"
+  },
+  "opt_linkedin_suggestions": {
+    "message": "Hide suggestions"
+  },
+  "opt_linkedin_suggestions_hint": {
+    "message": "Suggested posts and posts from people you don't follow"
+  },
+  "opt_linkedin_news": {
+    "message": "Hide news and the right column"
+  },
+  "opt_snapchat_spotlight": {
+    "message": "Block Spotlight"
+  },
+  "opt_tiktok_block": {
+    "message": "Block TikTok"
+  },
+  "opt_tiktok_block_hint": {
+    "message": "The whole site is short videos"
+  },
+  "opt_kwai_block": {
+    "message": "Block Kwai"
+  },
+  "opt_kwai_block_hint": {
+    "message": "The whole site is short videos"
+  }
+}
