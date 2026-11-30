@@ -1,0 +1,211 @@
+{
+  "extName": {
+    "message": "Stop Scroll"
+  },
+  "extDescription": {
+    "message": "Remove Shorts, Reels, anúncios e sugestões das redes sociais. Veja só quem você segue."
+  },
+  "popupToggleAll": {
+    "message": "Ativar ou desativar o Stop Scroll"
+  },
+  "popupSaved": {
+    "message": "✓ Salvo"
+  },
+  "popupAutoSave": {
+    "message": "As alterações são salvas automaticamente."
+  },
+  "popupOnThisSite": {
+    "message": "Você está neste site agora"
+  },
+  "popupOptionsCount": {
+    "message": "$COUNT$ opções",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupAllSites": {
+    "message": "Ver todos os sites →"
+  },
+  "popupBackToAll": {
+    "message": "← Todos os sites"
+  },
+  "popupBackToSite": {
+    "message": "← Voltar ao $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupActiveCount": {
+    "message": "$ACTIVE$ de $TOTAL$ ativas",
+    "placeholders": {
+      "active": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "popupSiteOff": {
+    "message": "Desativado"
+  },
+  "popupUnsupported": {
+    "message": "Este site não é afetado pelo Stop Scroll. Escolha uma rede social para ver as opções:"
+  },
+  "popupToggleSite": {
+    "message": "Ativar ou desativar $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockedTitle": {
+    "message": "Bloqueado — Stop Scroll"
+  },
+  "blockedHeading": {
+    "message": "Pare de rolar a tela."
+  },
+  "blockedThisSite": {
+    "message": "Este site"
+  },
+  "blockedSuffix": {
+    "message": "está bloqueado pelo Stop Scroll."
+  },
+  "blockedHint": {
+    "message": "Beba água, dê uma volta ou faça aquilo que você estava adiando."
+  },
+  "blockedBack": {
+    "message": "Voltar"
+  },
+  "opt_youtube_shorts": {
+    "message": "Ocultar Shorts"
+  },
+  "opt_youtube_shorts_hint": {
+    "message": "Prateleiras, abas e Shorts nas sugestões"
+  },
+  "opt_youtube_home": {
+    "message": "Abrir em Inscrições"
+  },
+  "opt_youtube_home_hint": {
+    "message": "A página inicial mostra só os canais em que você se inscreveu"
+  },
+  "opt_youtube_related": {
+    "message": "Ocultar sugestões ao lado do vídeo"
+  },
+  "opt_youtube_endscreen": {
+    "message": "Ocultar sugestões no fim do vídeo"
+  },
+  "opt_youtube_autoplay": {
+    "message": "Desativar reprodução automática"
+  },
+  "opt_youtube_ads": {
+    "message": "Ocultar anúncios na página"
+  },
+  "opt_youtube_ads_hint": {
+    "message": "Banners e vídeos patrocinados nas listas"
+  },
+  "opt_youtube_explore": {
+    "message": "Ocultar Explorar e Em alta"
+  },
+  "opt_youtube_explore_hint": {
+    "message": "Inclui \"Outras pessoas também assistiram\" na pesquisa"
+  },
+  "opt_instagram_reels": {
+    "message": "Ocultar Reels"
+  },
+  "opt_instagram_reels_hint": {
+    "message": "Um reel abre como publicação normal, sem deslizar"
+  },
+  "opt_instagram_following": {
+    "message": "Feed \"Seguindo\""
+  },
+  "opt_instagram_following_hint": {
+    "message": "Só contas que você segue, em ordem cronológica"
+  },
+  "opt_instagram_ads": {
+    "message": "Ocultar publicações patrocinadas"
+  },
+  "opt_instagram_suggestions": {
+    "message": "Ocultar sugestões"
+  },
+  "opt_instagram_suggestions_hint": {
+    "message": "\"Sugestões para você\" e posts de quem você não segue"
+  },
+  "opt_instagram_explore": {
+    "message": "Ocultar grade do Explorar"
+  },
+  "opt_instagram_explore_hint": {
+    "message": "A pesquisa continua funcionando"
+  },
+  "opt_instagram_threads": {
+    "message": "Ocultar links do Threads e Meta AI"
+  },
+  "opt_facebook_reels": {
+    "message": "Ocultar Reels"
+  },
+  "opt_facebook_ads": {
+    "message": "Ocultar publicações patrocinadas"
+  },
+  "opt_facebook_suggestions": {
+    "message": "Ocultar sugestões"
+  },
+  "opt_facebook_suggestions_hint": {
+    "message": "\"Sugestões para você\" e posts de quem você não segue"
+  },
+  "opt_facebook_sidebar": {
+    "message": "Ocultar coluna da direita"
+  },
+  "opt_facebook_sidebar_hint": {
+    "message": "Patrocinados, aniversários e contatos"
+  },
+  "opt_facebook_tabs": {
+    "message": "Ocultar Vídeo, Marketplace e Jogos"
+  },
+  "opt_x_following": {
+    "message": "Abrir sempre em \"Seguindo\""
+  },
+  "opt_x_following_hint": {
+    "message": "Em vez de \"Para você\""
+  },
+  "opt_x_ads": {
+    "message": "Ocultar anúncios"
+  },
+  "opt_x_whotofollow": {
+    "message": "Ocultar assuntos do momento e \"Quem seguir\""
+  },
+  "opt_x_explore": {
+    "message": "Ocultar Explorar, Grok e Premium"
+  },
+  "opt_linkedin_ads": {
+    "message": "Ocultar publicações promovidas"
+  },
+  "opt_linkedin_suggestions": {
+    "message": "Ocultar sugestões"
+  },
+  "opt_linkedin_suggestions_hint": {
+    "message": "Posts sugeridos e de quem você não segue"
+  },
+  "opt_linkedin_news": {
+    "message": "Ocultar notícias e coluna da direita"
+  },
+  "opt_snapchat_spotlight": {
+    "message": "Bloquear o Spotlight"
+  },
+  "opt_tiktok_block": {
+    "message": "Bloquear o TikTok"
+  },
+  "opt_tiktok_block_hint": {
+    "message": "O site inteiro é vídeos curtos"
+  },
+  "opt_kwai_block": {
+    "message": "Bloquear o Kwai"
+  },
+  "opt_kwai_block_hint": {
+    "message": "O site inteiro é vídeos curtos"
+  }
+}
